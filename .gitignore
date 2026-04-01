@@ -1,0 +1,42 @@
+# Runtime data
+data/
+Part-Data/
+
+# Credentials & sessions
+.env
+*.json
+!warehouse/*.json
+!package.json
+
+# Reference HTML files (large, not source code)
+Parts Catalog Home Page.html
+Parts Catalog Home Page_files/
+CR_Results.html
+FULL.xlsx
+.~lock.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agents
+.claude/
+.gemini/
+*.html
+*.xlsx
